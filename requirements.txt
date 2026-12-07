@@ -1,0 +1,4 @@
+customtkinter>=5.2.0
+Pillow>=10.0.0
+dissect.ntfs>=3.16,<4; python_version < "3.15"
+
